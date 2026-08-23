@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.svg" alt="Python Programming — From Basics to Advanced Banner" width="100%">
+</p>
+
 # 🐍 Python Programming — From Basics to Advanced
 
 > A comprehensive, step-by-step guide to Python programming — covering everything from foundational concepts to advanced topics, with real Python 3 code examples throughout.
